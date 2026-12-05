@@ -1,5 +1,11 @@
 # Claude Code Guidelines
 
+## Dual loop (middleware)
+
+This file is **#CORE**. The dual-loop operating model (Loop 1 task, Loop 2 meta) is **#MIDDLEWARE**:
+`$PROJECTS_ROOT\dsh-router\workspace\agent-protocol\DUAL_LOOP.md`. Read it at the start of every session.
+Where the two conflict, this file wins.
+
 Four principles in one file that directly address these issues:
 
 | Principle | Addresses |
